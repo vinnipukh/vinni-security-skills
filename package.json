@@ -4,13 +4,20 @@
   "description": "Cross-agent security audit, OWASP, SAST, threat-modeling, and bug-hunting skill bundle for pi, Claude Code, Codex, and Antigravity.",
   "keywords": [
     "pi-package",
+    "agent-skills",
     "skills",
     "security",
+    "security-audit",
+    "appsec",
     "owasp",
     "sast",
-    "bug-hunter"
+    "threat-modeling",
+    "bug-hunter",
+    "vulnerability-scanner",
+    "code-review"
   ],
   "license": "MIT",
+  "homepage": "https://github.com/vinnipukh/vinni-security-skills",
   "repository": {
     "type": "git",
     "url": "https://github.com/vinnipukh/vinni-security-skills.git"

@@ -29,6 +29,8 @@ Cross-agent security skill bundle usable across **Pi**, **Claude Code**, **Codex
 
 ### Antigravity (`agy`)
 ```bash
+agy plugin install https://github.com/vinnipukh/vinni-security-skills
+# or from a local clone:
 agy plugin validate E:/Projects/vinni-security-skills
 agy plugin install E:/Projects/vinni-security-skills
 ```
@@ -36,6 +38,8 @@ Or point `.agents/skills.json` at `E:/Projects/vinni-security-skills/skills`.
 
 ### Pi (`pi`)
 ```bash
+pi install git:github.com/vinnipukh/vinni-security-skills
+# or from a local clone:
 pi install E:/Projects/vinni-security-skills
 ```
 (Reads `package.json` `"pi": { "skills": ["./skills"] }`.)
@@ -43,8 +47,11 @@ pi install E:/Projects/vinni-security-skills
 ### Claude Code
 Use `--plugin-dir E:/Projects/vinni-security-skills`, or add the repo via `.claude-plugin/marketplace.json`.
 
-### Codex
-Load via `.codex-plugin/plugin.json` / `.agents/plugins/marketplace.json`, or symlink/copy `skills/*` into `~/.agents/skills/`.
+### Codex / `skills` CLI
+```bash
+npx skills add vinnipukh/vinni-security-skills
+```
+Or load via `.codex-plugin/plugin.json` / `.agents/plugins/marketplace.json`, or symlink/copy `skills/*` into `~/.agents/skills/`.
 
 ## References
 

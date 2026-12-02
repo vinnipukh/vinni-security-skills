@@ -5,12 +5,19 @@
   "author": {
     "name": "vinnipukh"
   },
+  "homepage": "https://github.com/vinnipukh/vinni-security-skills",
+  "repository": "https://github.com/vinnipukh/vinni-security-skills",
   "license": "MIT",
   "keywords": [
     "security",
+    "appsec",
+    "security-audit",
     "owasp",
     "sast",
     "bug-hunter",
-    "audit"
+    "threat-model",
+    "vulnerability-scanner",
+    "code-review",
+    "agent-skills"
   ]
 }
