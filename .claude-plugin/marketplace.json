@@ -1,0 +1,18 @@
+{
+  "name": "vinni-security-skills-dev",
+  "description": "Plugin marketplace manifest for vinni-security-skills",
+  "owner": {
+    "name": "vinnipukh"
+  },
+  "plugins": [
+    {
+      "name": "vinni-security-skills",
+      "description": "Cross-agent security audit, OWASP, SAST, and bug-hunting skill bundle",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "vinnipukh"
+      }
+    }
+  ]
+}

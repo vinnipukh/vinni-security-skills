@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vinni-security-skills",
+  "displayName": "Vinni Security Skills",
+  "version": "1.0.0",
+  "description": "Cross-agent security bundle combining security-router, security-audit, owasp-security, bug-hunter (all 11 skills), ghost-scan-code + ghost-repo-context, and pya.",
+  "category": "Security",
+  "keywords": [
+    "security",
+    "owasp",
+    "sast",
+    "bug-hunter",
+    "threat-model",
+    "audit"
+  ],
+  "author": {
+    "name": "vinnipukh"
+  },
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Use security-router to pick the right security skill and review this repo",
+    "Run an OWASP Top 10:2025 security review on my recent changes",
+    "Perform a full bug-hunter audit on src/"
+  ]
+}

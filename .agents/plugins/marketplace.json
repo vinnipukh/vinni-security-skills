@@ -1,0 +1,20 @@
+{
+  "name": "vinni-security-skills-dev",
+  "interface": {
+    "displayName": "Vinni Security Skills"
+  },
+  "plugins": [
+    {
+      "name": "vinni-security-skills",
+      "source": {
+        "source": "url",
+        "url": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Security"
+    }
+  ]
+}

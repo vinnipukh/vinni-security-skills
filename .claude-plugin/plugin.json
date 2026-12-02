@@ -1,0 +1,16 @@
+{
+  "name": "vinni-security-skills",
+  "description": "Cross-agent security bundle: security-router, security-audit, owasp-security, bug-hunter (11 skills), ghost-scan-code + ghost-repo-context, and pya.",
+  "version": "1.0.0",
+  "author": {
+    "name": "vinnipukh"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "owasp",
+    "sast",
+    "bug-hunter",
+    "audit"
+  ]
+}

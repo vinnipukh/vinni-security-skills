@@ -1,0 +1,33 @@
+{
+  "name": "vinni-security-skills",
+  "version": "1.0.0",
+  "description": "Cross-agent security audit, OWASP, SAST, threat-modeling, and bug-hunting skill bundle.",
+  "author": {
+    "name": "vinnipukh"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "owasp",
+    "sast",
+    "bug-hunter",
+    "threat-model",
+    "audit"
+  ],
+  "skills": "./skills/",
+  "hooks": {},
+  "interface": {
+    "displayName": "Vinni Security Skills",
+    "shortDescription": "Security routing, OWASP review, SAST, threat modeling, and adversarial bug hunting",
+    "longDescription": "Portable security skill bundle combining a poteto-style security-router with Cloudflare security-audit, OWASP security checklists, Bug Hunter (11 skills), Ghost scan-code + repo-context, and PYA.",
+    "developerName": "vinnipukh",
+    "category": "Security",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Use security-router to audit this repository",
+      "Review my changes against OWASP security standards"
+    ]
+  }
+}
